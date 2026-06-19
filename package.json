@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "help": "tsx scripts/help.ts",
     "build": "tsc",
     "dev:api": "tsx watch src/api/server.ts",
     "dev:worker": "tsx watch src/temporal/worker.ts",
