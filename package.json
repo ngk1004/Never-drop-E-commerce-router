@@ -1,0 +1,32 @@
+{
+  "name": "never-drop-e-commerce-router",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev:api": "tsx watch src/api/server.ts",
+    "dev:worker": "tsx watch src/temporal/worker.ts",
+    "dev:warehouse": "tsx watch scripts/mock-warehouse.ts",
+    "start:api": "node dist/api/server.js",
+    "start:worker": "node dist/temporal/worker.js",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "test:scenarios": "tsx scripts/test-scenarios.ts"
+  },
+  "dependencies": {
+    "@temporalio/activity": "~1.11.7",
+    "@temporalio/client": "~1.11.7",
+    "@temporalio/worker": "~1.11.7",
+    "@temporalio/workflow": "~1.11.7",
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.1",
+    "pg": "^8.13.3",
+    "stripe": "^17.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
